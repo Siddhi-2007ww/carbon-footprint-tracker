@@ -1,0 +1,16 @@
+category,item,unit,factor
+Transport,Petrol car,km,0.17
+Transport,Petrol two-wheeler,km,0.07
+Transport,City bus,km,0.09
+Transport,Metro,km,0.03
+Transport,Auto rickshaw,km,0.10
+Transport,Train,km,0.04
+Transport,Flight,km,0.15
+Electricity,Home electricity,kWh,0.71
+Electricity,LPG cooking,kg,2.98
+Food,Vegetarian meal,meal,0.60
+Food,Egg meal,meal,1.00
+Food,Chicken meal,meal,1.80
+Food,Mutton meal,meal,5.50
+Waste,Plastic waste,kg,2.50
+Waste,Food waste,kg,0.70

@@ -1,0 +1,63 @@
+date,category,item,quantity,emission_kg
+2026-10-01,Transport,City bus,12,1.08
+2026-10-01,Food,Vegetarian meal,3,1.8
+2026-10-04,Transport,City bus,10,0.9
+2026-10-04,Food,Vegetarian meal,3,1.8
+2026-10-04,Transport,Petrol car,40,6.8
+2026-10-05,Food,Chicken meal,2,3.6
+2026-10-07,Transport,City bus,15,1.35
+2026-10-07,Food,Vegetarian meal,3,1.8
+2026-10-10,Transport,City bus,8,0.72
+2026-10-10,Food,Vegetarian meal,3,1.8
+2026-10-10,Electricity,LPG cooking,8,23.84
+2026-10-11,Transport,Petrol car,40,6.8
+2026-10-12,Food,Egg meal,2,2.0
+2026-10-13,Transport,City bus,8,0.72
+2026-10-13,Food,Vegetarian meal,3,1.8
+2026-10-14,Waste,Plastic waste,1.2,3.0
+2026-10-16,Transport,City bus,8,0.72
+2026-10-16,Food,Vegetarian meal,3,1.8
+2026-10-18,Transport,Petrol car,20,3.4
+2026-10-19,Transport,City bus,12,1.08
+2026-10-19,Food,Vegetarian meal,3,1.8
+2026-10-19,Food,Mutton meal,1,5.5
+2026-10-22,Transport,City bus,8,0.72
+2026-10-22,Food,Vegetarian meal,3,1.8
+2026-10-22,Transport,Train,180,7.2
+2026-10-25,Transport,City bus,10,0.9
+2026-10-25,Food,Vegetarian meal,3,1.8
+2026-10-25,Transport,Petrol car,28,4.76
+2026-10-26,Food,Chicken meal,2,3.6
+2026-10-28,Transport,City bus,8,0.72
+2026-10-28,Food,Vegetarian meal,3,1.8
+2026-10-28,Waste,Food waste,3.5,2.45
+2026-10-30,Electricity,Home electricity,95,67.45
+2026-10-31,Transport,City bus,8,0.72
+2026-10-31,Food,Vegetarian meal,3,1.8
+2026-11-01,Transport,Metro,10,0.3
+2026-11-01,Food,Vegetarian meal,3,1.8
+2026-11-03,Food,Chicken meal,1,1.8
+2026-11-04,Transport,Metro,18,0.54
+2026-11-04,Food,Vegetarian meal,3,1.8
+2026-11-07,Transport,Metro,10,0.3
+2026-11-07,Food,Vegetarian meal,3,1.8
+2026-11-07,Transport,Petrol car,22,3.74
+2026-11-08,Electricity,LPG cooking,7,20.86
+2026-11-10,Transport,Metro,10,0.3
+2026-11-10,Food,Vegetarian meal,3,1.8
+2026-11-10,Food,Egg meal,2,2.0
+2026-11-12,Waste,Plastic waste,0.8,2.0
+2026-11-13,Transport,Metro,12,0.36
+2026-11-13,Food,Vegetarian meal,3,1.8
+2026-11-16,Transport,Metro,10,0.3
+2026-11-16,Food,Vegetarian meal,3,1.8
+2026-11-17,Food,Chicken meal,1,1.8
+2026-11-19,Transport,Metro,18,0.54
+2026-11-19,Food,Vegetarian meal,3,1.8
+2026-11-21,Transport,Petrol car,22,3.74
+2026-11-22,Transport,Metro,10,0.3
+2026-11-22,Food,Vegetarian meal,3,1.8
+2026-11-24,Waste,Food waste,2.0,1.4
+2026-11-25,Transport,Metro,12,0.36
+2026-11-25,Food,Vegetarian meal,3,1.8
+2026-11-25,Electricity,Home electricity,82,58.22
